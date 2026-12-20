@@ -1,0 +1,4 @@
+{
+    baseUrl: "http://panel.pterodactyl.cloud:4224",
+    wsUrl: "ws://panel.pterodactyl.cloud:4224"
+}
